@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="850" viewBox="0 0 1400 850" role="img" aria-labelledby="title desc">
+  <title id="title">Estimated generation of the specified residue categories</title>
+  <desc id="desc">Vertical bar chart showing estimated generation of specified agricultural residue categories in India during 2023–24, expressed in million tonnes.</desc>
+  <style>
+    .title{font:700 30px Arial,sans-serif;fill:#17365D}
+    .panel{font:700 28px Arial,sans-serif;fill:#17365D}
+    .axis{stroke:#263747;stroke-width:2}
+    .grid{stroke:#C7D3DF;stroke-width:1.5;stroke-dasharray:5 5}
+    .tick{font:400 18px Arial,sans-serif;fill:#263747}
+    .label{font:400 18px Arial,sans-serif;fill:#263747}
+    .value{font:700 17px Arial,sans-serif;fill:#17365D}
+    .axis-title{font:700 20px Arial,sans-serif;fill:#263747}
+    .bar{fill:#ED7D31;stroke:#A64B12;stroke-width:1.5}
+  </style>
+
+  <text class="panel" x="35" y="48">(b)</text>
+  <text class="title" x="700" y="52" text-anchor="middle">Estimated generation of the specified residue categories</text>
+
+  <!-- grid and y-axis ticks: plot y=110..690, scale 0..250 Mt -->
+  <line class="grid" x1="105" y1="110" x2="1350" y2="110"/>
+  <line class="grid" x1="105" y1="226" x2="1350" y2="226"/>
+  <line class="grid" x1="105" y1="342" x2="1350" y2="342"/>
+  <line class="grid" x1="105" y1="458" x2="1350" y2="458"/>
+  <line class="grid" x1="105" y1="574" x2="1350" y2="574"/>
+  <line class="axis" x1="105" y1="690" x2="1350" y2="690"/>
+  <line class="axis" x1="105" y1="110" x2="105" y2="690"/>
+
+  <text class="tick" x="88" y="696" text-anchor="end">0</text>
+  <text class="tick" x="88" y="580" text-anchor="end">50</text>
+  <text class="tick" x="88" y="464" text-anchor="end">100</text>
+  <text class="tick" x="88" y="348" text-anchor="end">150</text>
+  <text class="tick" x="88" y="232" text-anchor="end">200</text>
+  <text class="tick" x="88" y="116" text-anchor="end">250</text>
+
+  <text class="axis-title" transform="translate(30 400) rotate(-90)" text-anchor="middle">Estimated residue generation (Mt)</text>
+  <text class="axis-title" x="725" y="825" text-anchor="middle">Crop</text>
+
+  <!-- Bars -->
+  <rect class="bar" x="135" y="210.36" width="82" height="479.64"/>
+  <rect class="bar" x="270" y="295.74" width="82" height="394.26"/>
+  <rect class="bar" x="405" y="374.60" width="82" height="315.40"/>
+  <rect class="bar" x="540" y="515.23" width="82" height="174.77"/>
+  <rect class="bar" x="675" y="651.51" width="82" height="38.49"/>
+  <rect class="bar" x="810" y="638.47" width="82" height="51.53"/>
+  <rect class="bar" x="945" y="637.08" width="82" height="52.92"/>
+  <rect class="bar" x="1080" y="642.53" width="82" height="47.47"/>
+  <rect class="bar" x="1215" y="661.84" width="82" height="28.16"/>
+
+  <!-- Values -->
+  <text class="value" x="176" y="196" text-anchor="middle">206.74</text>
+  <text class="value" x="311" y="282" text-anchor="middle">169.94</text>
+  <text class="value" x="446" y="361" text-anchor="middle">135.95</text>
+  <text class="value" x="581" y="501" text-anchor="middle">75.33</text>
+  <text class="value" x="716" y="637" text-anchor="middle">16.59</text>
+  <text class="value" x="851" y="624" text-anchor="middle">22.21</text>
+  <text class="value" x="986" y="623" text-anchor="middle">22.81</text>
+  <text class="value" x="1121" y="628" text-anchor="middle">20.46</text>
+  <text class="value" x="1256" y="647" text-anchor="middle">12.14</text>
+
+  <!-- Crop labels -->
+  <text class="label" x="176" y="724" text-anchor="middle">Rice</text>
+  <text class="label" x="311" y="724" text-anchor="middle">Wheat</text>
+  <text class="label" x="446" y="724" text-anchor="middle">Sugarcane</text>
+  <text class="label" x="581" y="724" text-anchor="middle">Maize</text>
+  <text class="label" x="716" y="724" text-anchor="middle">Cotton</text>
+  <text class="label" x="851" y="724" text-anchor="middle">Soybean</text>
+  <text class="label" x="986" y="718" text-anchor="middle">
+    <tspan x="986" dy="0">Rapeseed &amp;</tspan><tspan x="986" dy="22">mustard</tspan>
+  </text>
+  <text class="label" x="1121" y="724" text-anchor="middle">Groundnut</text>
+  <text class="label" x="1256" y="724" text-anchor="middle">Gram</text>
+</svg>

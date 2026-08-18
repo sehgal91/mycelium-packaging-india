@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1050" viewBox="0 0 1400 1050" role="img" aria-labelledby="title desc">
+  <title id="title">Conceptual framework for converting agricultural residues into sustainable mycelium-based protective packaging</title>
+  <desc id="desc">Eight-stage process diagram from agricultural residues through mycelium composite production to protective packaging and end-of-life pathways, with environmental, economic and assessment-boundary considerations.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L11,5.5 L0,11 Z" fill="#000000"/>
+    </marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.16"/>
+    </filter>
+    <style>
+      .title{font:700 32px Arial,sans-serif;fill:#000000}
+      .box-title{font:700 22px Arial,sans-serif;fill:#000000}
+      .body{font:400 18px Arial,sans-serif;fill:#000000}
+      .small-title{font:700 19px Arial,sans-serif;fill:#000000}
+      .small{font:400 16px Arial,sans-serif;fill:#000000}
+      .step{font:700 16px Arial,sans-serif;fill:#FFFFFF}
+      .arrow{fill:none;stroke:#000000;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arrow)}
+      .bio,.process,.product,.end,.callout1,.callout2,.callout3{fill:#FFFFFF;stroke:#000000;stroke-width:2.5}
+      .badge-bio,.badge-process,.badge-product{fill:#000000}
+    </style>
+  </defs>
+
+  <rect width="1400" height="1050" fill="#FFFFFF"/>
+  <text class="title" x="700" y="48" text-anchor="middle">Conversion of agricultural residues into mycelium-based protective packaging</text>
+
+  <!-- Row 1 -->
+  <g>
+    <rect class="bio" x="70" y="95" width="370" height="205" rx="18"/>
+    <circle class="badge-bio" cx="105" cy="127" r="20"/><text class="step" x="105" y="133" text-anchor="middle">1</text>
+    <text class="box-title" x="255" y="132" text-anchor="middle">Agricultural residues</text>
+    <text class="body" x="105" y="172"><tspan x="105" dy="0">• Rice straw and husk</tspan><tspan x="105" dy="25">• Wheat straw</tspan><tspan x="105" dy="25">• Sugarcane bagasse</tspan><tspan x="105" dy="25">• Maize and other selected residues</tspan></text>
+
+    <rect class="bio" x="515" y="95" width="370" height="205" rx="18"/>
+    <circle class="badge-bio" cx="550" cy="127" r="20"/><text class="step" x="550" y="133" text-anchor="middle">2</text>
+    <text class="box-title" x="700" y="132" text-anchor="middle">Collection and logistics</text>
+    <text class="body" x="550" y="172"><tspan x="550" dy="0">• Residue collection</tspan><tspan x="550" dy="25">• Transportation and storage</tspan><tspan x="550" dy="25">• Moisture management</tspan><tspan x="550" dy="25">• Regional supply organization</tspan></text>
+
+    <rect class="bio" x="960" y="95" width="370" height="205" rx="18"/>
+    <circle class="badge-bio" cx="995" cy="127" r="20"/><text class="step" x="995" y="133" text-anchor="middle">3</text>
+    <text class="box-title" x="1145" y="132" text-anchor="middle">Substrate preparation</text>
+    <text class="body" x="995" y="172"><tspan x="995" dy="0">• Cleaning and size reduction</tspan><tspan x="995" dy="25">• Moisture adjustment</tspan><tspan x="995" dy="25">• Pasteurization or sterilization</tspan><tspan x="995" dy="25">• Supplementation, if required</tspan></text>
+  </g>
+
+  <path class="arrow" d="M440 198 H505"/>
+  <path class="arrow" d="M885 198 H950"/>
+  <path class="arrow" d="M1145 300 V342"/>
+
+  <!-- Row 2, right to left -->
+  <g>
+    <rect class="process" x="960" y="355" width="370" height="205" rx="18"/>
+    <circle class="badge-process" cx="995" cy="387" r="20"/><text class="step" x="995" y="393" text-anchor="middle">4</text>
+    <text class="box-title" x="1145" y="392" text-anchor="middle">Fungal inoculation</text>
+    <text class="body" x="995" y="432"><tspan x="995" dy="0">• Suitable fungal species selected</tspan><tspan x="995" dy="25">• Fungal spawn added</tspan><tspan x="995" dy="25">• Spawn and substrate mixed</tspan></text>
+
+    <rect class="process" x="515" y="355" width="370" height="205" rx="18"/>
+    <circle class="badge-process" cx="550" cy="387" r="20"/><text class="step" x="550" y="393" text-anchor="middle">5</text>
+    <text class="box-title" x="740" y="392" text-anchor="middle">Moulding and mycelial growth</text>
+    <text class="body" x="550" y="432"><tspan x="550" dy="0">• Filling of packaging moulds</tspan><tspan x="550" dy="25">• Controlled growth conditions</tspan><tspan x="550" dy="25">• Mycelial colonization</tspan><tspan x="550" dy="25">• Biological binding of particles</tspan></text>
+
+    <rect class="process" x="70" y="355" width="370" height="205" rx="18"/>
+    <circle class="badge-process" cx="105" cy="387" r="20"/><text class="step" x="105" y="393" text-anchor="middle">6</text>
+    <text class="box-title" x="275" y="392" text-anchor="middle">Termination and finishing</text>
+    <text class="body" x="105" y="432"><tspan x="105" dy="0">• Drying or heat treatment</tspan><tspan x="105" dy="25">• Removal from mould</tspan><tspan x="105" dy="25">• Trimming and finishing</tspan><tspan x="105" dy="25">• Quality and performance testing</tspan></text>
+  </g>
+
+  <path class="arrow" d="M960 458 H895"/>
+  <path class="arrow" d="M515 458 H450"/>
+  <path class="arrow" d="M255 560 V600"/>
+
+  <!-- Row 3 -->
+  <g>
+    <rect class="product" x="190" y="615" width="450" height="165" rx="20"/>
+    <circle class="badge-product" cx="228" cy="647" r="20"/><text class="step" x="228" y="653" text-anchor="middle">7</text>
+    <text class="box-title" x="415" y="652" text-anchor="middle">Protective-packaging product</text>
+    <text class="body" x="235" y="694"><tspan x="235" dy="0">• Lightweight, moulded cushioning structure</tspan><tspan x="235" dy="25">• Renewable feedstock and packaging function</tspan><tspan x="235" dy="25">• Potential alternative to EPS packaging</tspan></text>
+
+    <rect class="end" x="760" y="615" width="450" height="165" rx="20"/>
+    <circle class="badge-process" cx="798" cy="647" r="20"/><text class="step" x="798" y="653" text-anchor="middle">8</text>
+    <text class="box-title" x="985" y="652" text-anchor="middle">Potential end-of-life pathways</text>
+    <text class="body" x="805" y="694"><tspan x="805" dy="0">• Reuse, where appropriate</tspan><tspan x="805" dy="25">• Composting or biodegradation</tspan><tspan x="805" dy="25">• Return to the biological cycle</tspan></text>
+  </g>
+  <path class="arrow" d="M640 698 H750"/>
+
+  <!-- Supporting considerations -->
+  <text class="small-title" x="700" y="825" text-anchor="middle">KEY CONSIDERATIONS FOR NATIONAL IMPLEMENTATION</text>
+
+  <rect class="callout1" x="55" y="850" width="405" height="160" rx="15"/>
+  <text class="small-title" x="257" y="882" text-anchor="middle">Environmental considerations</text>
+  <text class="small" x="85" y="914"><tspan x="85" dy="0">• Agricultural-residue utilization</tspan><tspan x="85" dy="22">• Potential avoidance of residue burning</tspan><tspan x="85" dy="22">• Reduced fossil-derived packaging demand</tspan><tspan x="85" dy="22">• Biodegradable end-of-life options</tspan></text>
+
+  <rect class="callout2" x="498" y="850" width="405" height="160" rx="15"/>
+  <text class="small-title" x="700" y="882" text-anchor="middle">Economic and logistical considerations</text>
+  <text class="small" x="528" y="914"><tspan x="528" dy="0">• Feedstock availability</tspan><tspan x="528" dy="22">• Collection, transport and storage</tspan><tspan x="528" dy="22">• Processing infrastructure</tspan><tspan x="528" dy="22">• Potential for regional manufacturing</tspan></text>
+
+  <rect class="callout3" x="940" y="850" width="405" height="160" rx="15"/>
+  <text class="small-title" x="1142" y="882" text-anchor="middle">Assessment boundary</text>
+  <text class="small" x="970" y="914"><tspan x="970" dy="0">• Preliminary national resource assessment</tspan><tspan x="970" dy="22">• Evidence-based qualitative comparison</tspan><tspan x="970" dy="22">• Not a full techno-economic analysis</tspan><tspan x="970" dy="22">• Not a full life-cycle assessment</tspan></text>
+</svg>

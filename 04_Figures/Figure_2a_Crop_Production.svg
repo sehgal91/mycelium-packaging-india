@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="850" viewBox="0 0 1400 850" role="img" aria-labelledby="title desc">
+  <title id="title">National production of the selected crops</title>
+  <desc id="desc">Vertical bar chart of 2023–24 production in million tonnes for nine selected Indian crops.</desc>
+  <style>
+    .title{font:700 30px Arial,sans-serif;fill:#17365D}
+    .panel{font:700 28px Arial,sans-serif;fill:#17365D}
+    .axis{stroke:#263747;stroke-width:2}
+    .grid{stroke:#C7D3DF;stroke-width:1.5;stroke-dasharray:5 5}
+    .tick{font:400 18px Arial,sans-serif;fill:#263747}
+    .label{font:400 18px Arial,sans-serif;fill:#263747}
+    .value{font:700 17px Arial,sans-serif;fill:#17365D}
+    .axis-title{font:700 20px Arial,sans-serif;fill:#263747}
+    .bar{fill:#2F75B5;stroke:#17365D;stroke-width:1.5}
+  </style>
+
+  <text class="panel" x="35" y="48">(a)</text>
+  <text class="title" x="700" y="52" text-anchor="middle">National production of the selected crops</text>
+
+  <!-- grid and y-axis ticks: plot y=110..690, scale 0..500 Mt -->
+  <line class="grid" x1="105" y1="110" x2="1350" y2="110"/>
+  <line class="grid" x1="105" y1="226" x2="1350" y2="226"/>
+  <line class="grid" x1="105" y1="342" x2="1350" y2="342"/>
+  <line class="grid" x1="105" y1="458" x2="1350" y2="458"/>
+  <line class="grid" x1="105" y1="574" x2="1350" y2="574"/>
+  <line class="axis" x1="105" y1="690" x2="1350" y2="690"/>
+  <line class="axis" x1="105" y1="110" x2="105" y2="690"/>
+
+  <text class="tick" x="88" y="696" text-anchor="end">0</text>
+  <text class="tick" x="88" y="580" text-anchor="end">100</text>
+  <text class="tick" x="88" y="464" text-anchor="end">200</text>
+  <text class="tick" x="88" y="348" text-anchor="end">300</text>
+  <text class="tick" x="88" y="232" text-anchor="end">400</text>
+  <text class="tick" x="88" y="116" text-anchor="end">500</text>
+
+  <text class="axis-title" transform="translate(30 400) rotate(-90)" text-anchor="middle">Production (Mt)</text>
+  <text class="axis-title" x="725" y="825" text-anchor="middle">Crop</text>
+
+  <!-- Bars -->
+  <rect class="bar" x="135" y="530.10" width="82" height="159.90"/>
+  <rect class="bar" x="270" y="558.58" width="82" height="131.42"/>
+  <rect class="bar" x="405" y="164.34" width="82" height="525.66"/>
+  <rect class="bar" x="540" y="646.30" width="82" height="43.70"/>
+  <rect class="bar" x="675" y="683.59" width="82" height="6.41"/>
+  <rect class="bar" x="810" y="674.85" width="82" height="15.15"/>
+  <rect class="bar" x="945" y="674.62" width="82" height="15.38"/>
+  <rect class="bar" x="1080" y="678.19" width="82" height="11.81"/>
+  <rect class="bar" x="1215" y="677.19" width="82" height="12.81"/>
+
+  <!-- Values -->
+  <text class="value" x="176" y="516" text-anchor="middle">137.83</text>
+  <text class="value" x="311" y="544" text-anchor="middle">113.29</text>
+  <text class="value" x="446" y="150" text-anchor="middle">453.16</text>
+  <text class="value" x="581" y="632" text-anchor="middle">37.67</text>
+  <text class="value" x="716" y="668" text-anchor="middle">5.53</text>
+  <text class="value" x="851" y="660" text-anchor="middle">13.06</text>
+  <text class="value" x="986" y="660" text-anchor="middle">13.26</text>
+  <text class="value" x="1121" y="664" text-anchor="middle">10.18</text>
+  <text class="value" x="1256" y="663" text-anchor="middle">11.04</text>
+
+  <!-- Crop labels -->
+  <text class="label" x="176" y="724" text-anchor="middle">Rice</text>
+  <text class="label" x="311" y="724" text-anchor="middle">Wheat</text>
+  <text class="label" x="446" y="724" text-anchor="middle">Sugarcane</text>
+  <text class="label" x="581" y="724" text-anchor="middle">Maize</text>
+  <text class="label" x="716" y="724" text-anchor="middle">Cotton</text>
+  <text class="label" x="851" y="724" text-anchor="middle">Soybean</text>
+  <text class="label" x="986" y="718" text-anchor="middle">
+    <tspan x="986" dy="0">Rapeseed &amp;</tspan><tspan x="986" dy="22">mustard</tspan>
+  </text>
+  <text class="label" x="1121" y="724" text-anchor="middle">Groundnut</text>
+  <text class="label" x="1256" y="724" text-anchor="middle">Gram</text>
+</svg>

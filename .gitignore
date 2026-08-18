@@ -1,0 +1,4 @@
+*.inspect.ndjson
+~$*.xlsx
+.DS_Store
+Thumbs.db

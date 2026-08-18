@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1030" viewBox="0 0 1400 1030" role="img" aria-labelledby="title desc">
+  <title id="title">Workflow for evaluating agricultural residues for mycelium-based protective packaging</title>
+  <desc id="desc">Six methodological stages arranged as two boxes per row, followed by a priority feedstocks output box.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#17365D"/>
+    </marker>
+    <style>
+      .box { fill:#E7F0F8; stroke:#17365D; stroke-width:3; rx:18; }
+      .out { fill:#E2F0D9; stroke:#548235; stroke-width:3; rx:18; }
+      .head { font:700 24px Arial, sans-serif; fill:#17365D; }
+      .body { font:400 21px Arial, sans-serif; fill:#263747; }
+      .outhead { font:700 24px Arial, sans-serif; fill:#375623; }
+      .arrow { fill:none; stroke:#17365D; stroke-width:5; marker-end:url(#arrow); }
+    </style>
+  </defs>
+
+  <!-- Row 1 -->
+  <rect class="box" x="70" y="45" width="560" height="210"/>
+  <text class="head" x="350" y="88" text-anchor="middle">1. CROP PRODUCTION DATA</text>
+  <text class="body" x="110" y="137">
+    <tspan x="110" dy="0">• Nine selected Indian crops</tspan>
+    <tspan x="110" dy="39">• Official 2023–24 production data</tspan>
+    <tspan x="110" dy="39">• Unit standardization</tspan>
+  </text>
+
+  <rect class="box" x="770" y="45" width="560" height="210"/>
+  <text class="head" x="1050" y="82" text-anchor="middle">2. RESIDUE DEFINITION AND</text>
+  <text class="head" x="1050" y="112" text-anchor="middle">RPR SELECTION</text>
+  <text class="body" x="810" y="157">
+    <tspan x="810" dy="0">• Specified residue category per crop</tspan>
+    <tspan x="810" dy="36">• Selected RPR from published sources</tspan>
+    <tspan x="810" dy="36">• DOI or URL recorded</tspan>
+  </text>
+
+  <!-- Row 2 -->
+  <rect class="box" x="70" y="335" width="560" height="225"/>
+  <text class="head" x="350" y="374" text-anchor="middle">4. BIOMASS AVAILABILITY AND</text>
+  <text class="head" x="350" y="404" text-anchor="middle">REGIONAL CONTEXT</text>
+  <text class="body" x="110" y="454">
+    <tspan x="110" dy="0">• Estimated residue quantity</tspan>
+    <tspan x="110" dy="39">• Major producing states</tspan>
+    <tspan x="110" dy="39">• Field or processing-site availability</tspan>
+  </text>
+
+  <rect class="box" x="770" y="335" width="560" height="225"/>
+  <text class="head" x="1050" y="380" text-anchor="middle">3. RESIDUE CALCULATION</text>
+  <text class="body" x="810" y="438">
+    <tspan x="810" dy="0">• Estimated residue = production × RPR</tspan>
+    <tspan x="810" dy="42">• Crop-level residue quantity</tspan>
+    <tspan x="810" dy="42">• Percentage contribution</tspan>
+  </text>
+
+  <!-- Row 3 -->
+  <rect class="box" x="70" y="645" width="560" height="235"/>
+  <text class="head" x="350" y="685" text-anchor="middle">5. LITERATURE AND</text>
+  <text class="head" x="350" y="715" text-anchor="middle">TECHNICAL EVIDENCE</text>
+  <text class="body" x="110" y="760">
+    <tspan x="110" dy="0">• Mycelium-compatible substrates</tspan>
+    <tspan x="110" dy="36">• Fungal species and applications</tspan>
+    <tspan x="110" dy="36">• Direct and general evidence distinguished</tspan>
+  </text>
+
+  <rect class="box" x="770" y="645" width="560" height="235"/>
+  <text class="head" x="1050" y="685" text-anchor="middle">6. PRELIMINARY COMPARISON</text>
+  <text class="head" x="1050" y="715" text-anchor="middle">AND PRIORITIZATION</text>
+  <text class="body" x="810" y="755">
+    <tspan x="810" dy="0">• Biomass availability and logistics</tspan>
+    <tspan x="810" dy="34">• Technical evidence</tspan>
+    <tspan x="810" dy="34">• Environmental benefit</tspan>
+    <tspan x="810" dy="34">• Commercial potential</tspan>
+  </text>
+
+  <!-- Priority output -->
+  <rect class="out" x="770" y="925" width="560" height="85"/>
+  <text class="outhead" x="1050" y="958" text-anchor="middle">PRIORITY FEEDSTOCKS</text>
+  <text class="body" x="1050" y="991" text-anchor="middle">Rice straw • Wheat straw • Bagasse • Maize stalk</text>
+
+  <!-- S-shaped arrows -->
+  <path class="arrow" d="M630 150 H750"/>
+  <path class="arrow" d="M1050 255 V315"/>
+  <path class="arrow" d="M770 448 H650"/>
+  <path class="arrow" d="M350 560 V625"/>
+  <path class="arrow" d="M630 762 H750"/>
+  <path class="arrow" d="M1050 880 V910"/>
+</svg>
